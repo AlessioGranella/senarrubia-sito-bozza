@@ -37,9 +37,20 @@
 .ruota__avanti { width: 34px; height: 34px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--se-bianco) 45%, transparent); background: none; color: inherit; display: grid; place-items: center; cursor: pointer; }
 .ruota__avanti .ic { width: 16px; height: 16px; }
 .hero__stagione.da-confermare { outline-color: var(--se-cielo); outline-offset: 6px; }
+/* Mobile: il riquadro diventa una riga sintetica SOTTO il sottotitolo, così la foto resta libera.
+   La barra prenota copre gli ultimi 90px della hero: il riquadro sta subito sopra. */
 @media (max-width: 760px) {
-  .hero__stagione { top: calc(var(--testata-h) + 8px); right: var(--se-gutter); left: var(--se-gutter); width: auto; padding: 16px 18px 14px; }
-  .ruota__grande { font-size: 1.5rem; }
+  .hero__corpo { bottom: 186px; }
+  .hero__stagione { top: auto; bottom: 108px; right: var(--se-gutter); left: var(--se-gutter); width: auto;
+    padding: 9px 9px 9px 16px; border-radius: var(--se-radius-pill); display: flex; align-items: center; gap: 12px; }
+  .hero__stagione .ruota__voci { flex: 1; min-width: 0; }
+  .hero__stagione .ruota__eti { font-size: .62rem; letter-spacing: .12em; margin-bottom: 1px; }
+  .hero__stagione .ruota__grande { font-size: 1rem; font-weight: 800; line-height: 1.2; letter-spacing: -.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hero__stagione .ruota__grande br { display: none; }
+  .hero__stagione .ruota__grande em { font-weight: 500; }
+  .hero__stagione .ruota__grande em::before { content: " "; white-space: pre; }
+  .hero__stagione .ruota__sotto, .hero__stagione .ruota__punti { display: none; }
+  .hero__stagione .ruota__piede { margin: 0; flex: none; }
   .hero__punti { display: none; }
 }
 
@@ -229,6 +240,10 @@
 .taglia.is-adatta .taglia__sigla { background: var(--se-cotto); color: var(--se-bianco); }
 .taglia.is-adatta::before { content: "Fa per te"; position: absolute; top: 22px; right: 22px; background: var(--se-cielo); color: var(--se-nero); font-size: var(--se-fs-caption); font-weight: 800; padding: 5px 12px; border-radius: var(--se-radius-pill); }
 .taglie.ha-scelta .taglia:not(.is-adatta) { opacity: .5; }
+/* home: le card portano alla pagina piazzole */
+a.taglia { text-decoration: none; color: inherit; }
+a.taglia:hover { border-color: var(--se-cotto); transform: translateY(-4px); box-shadow: 0 30px 60px -36px rgba(80, 25, 18, .45); }
+a.taglia .link-freccia { justify-self: start; }
 @media (max-width: 900px) { .taglie { grid-template-columns: 1fr; } }
 
 /* zone sulla mappa */

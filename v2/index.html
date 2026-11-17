@@ -72,14 +72,6 @@
     <p class="prenota__errore" data-errore role="alert"></p>
   </form>
 
-  <!-- V2 · STRISCIA: i punti chiave sempre in vista -->
-  <div class="striscia" aria-label="In breve">
-    <div class="striscia__binario">
-      <span>Aperti <b data-stagione="periodo"></b></span><span>Pineta secolare</span><span>Accesso diretto al mare</span><span>Piscina 25×10 m</span><span>Oasi dei fenicotteri</span><span>Pet friendly</span><span>Animazione per grandi e bambini</span>
-      <span aria-hidden="true">Aperti <b data-stagione="periodo"></b></span><span aria-hidden="true">Pineta secolare</span><span aria-hidden="true">Accesso diretto al mare</span><span aria-hidden="true">Piscina 25×10 m</span><span aria-hidden="true">Oasi dei fenicotteri</span><span aria-hidden="true">Pet friendly</span><span aria-hidden="true">Animazione per grandi e bambini</span>
-    </div>
-  </div>
-
   <!-- MANIFESTO ---------------------------------------------------------->
   <section class="manifesto contenitore">
     <img class="manifesto__icona appare" src="../assets/brand/pittogramma-ufficiale.svg" alt="">
@@ -126,10 +118,20 @@
         </div>
       </div>
       <div class="orizzontale__vetrina"><div class="orizzontale__binario" id="binario"></div></div>
-      <div class="quanti appare">
-        <span class="quanti__label">Quanti siete?</span>
-        <a href="sistemazioni.html?ospiti=2">2</a><a href="sistemazioni.html?ospiti=3">3</a><a href="sistemazioni.html?ospiti=4">4</a><a href="sistemazioni.html?ospiti=5">5</a><a href="sistemazioni.html?ospiti=6">6</a>
+    </div>
+  </section>
+
+  <!-- PIAZZOLE (subito dopo «Dove dormire») ------------------------------->
+  <section class="sezione" aria-labelledby="t-piaz">
+    <div class="contenitore">
+      <div class="intesta">
+        <div><p class="occhiello">Piazzole</p><h2 class="titolo-xl" id="t-piaz" data-righe>Con la tenda, la roulotte <em>o il camper</em></h2></div>
+        <div class="appare">
+          <p class="sotto-titolo">Tre misure di piazzola, all’ombra della pineta e con la corrente. Dicci con cosa viaggi e ti mostriamo quella che fa per te.</p>
+          <a class="link-freccia" href="piazzole.html" style="margin-top:14px">Trova la tua piazzola <svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+        </div>
       </div>
+      <div class="taglie taglie--home" id="taglie-home"></div>
     </div>
   </section>
 
@@ -189,17 +191,17 @@
     </div>
   </section>
 
-  <!-- V2 · TRE PORTE: piazzole, mappa, offerte ---------------------------->
+  <!-- V2 · TRE PORTE: info utili, mappa, offerte ---------------------------->
   <section class="sezione sezione--chiara" aria-labelledby="t-porte">
     <div class="contenitore">
       <div class="intesta">
-        <div><p class="occhiello">Prima di partire</p><h2 class="titolo-xl" id="t-porte" data-righe>Scegli il posto <em>giusto per te</em></h2></div>
-        <p class="sotto-titolo appare">Piazzole per misura, la mappa con tutti i servizi e le offerte della stagione.</p>
+        <div><p class="occhiello">Prima di partire</p><h2 class="titolo-xl" id="t-porte" data-righe>Tutto quello che serve <em>per organizzarti</em></h2></div>
+        <p class="sotto-titolo appare">Le regole del campeggio, la mappa con tutti i servizi e le offerte della stagione.</p>
       </div>
       <div class="porte">
-        <a class="porta appare" href="piazzole.html">
-          <div class="porta__img"><img src="../assets/foto/camper.jpg" alt="" loading="lazy"><span class="taglie-mini" aria-hidden="true"><span>S</span><span>M</span><span>L</span></span></div>
-          <div class="porta__corpo"><h3>Piazzole S, M e L</h3><p>Dicci con cosa viaggi, tenda, roulotte o camper: ti mostriamo la misura che fa per te e quanto dista dal mare.</p><span class="link-freccia">Trova la tua piazzola <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></div>
+        <a class="porta appare" href="info-utili.html">
+          <div class="porta__img"><img src="../assets/foto/ds-cartelli.jpg" alt="" loading="lazy"></div>
+          <div class="porta__corpo"><h3>Info utili</h3><p>Arrivo e partenza, orari del silenzio, animali, piscina e raccolta differenziata: le regole in breve, con il regolamento in PDF.</p><span class="link-freccia">Leggi le info utili <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></div>
         </a>
         <a class="porta appare" href="mappa.html">
           <div class="porta__img"><img src="img/mappa.jpg" alt="" loading="lazy" style="object-position:55% 50%"></div>
@@ -245,25 +247,6 @@
         <article class="forza__voce appare"><img src="../assets/foto/ds-casetta-coppia.jpg" alt="" loading="lazy"><div class="forza__corpo"><span class="forza__num">04</span><h3>Case nella pineta</h3><p>Case mobili e tende lodge con bagno privato e veranda, tra gli alberi.</p></div></article>
         <article class="forza__voce appare"><img src="../assets/foto/ds-oasi-birdwatching.jpg" alt="" loading="lazy"><div class="forza__corpo"><span class="forza__num">05</span><h3>Al centro della Sardegna</h3><p>Da qui si raggiungono il Sinis, la Costa Verde e Oristano in poco tempo.</p></div></article>
       </div>
-    </div>
-  </section>
-
-  <!-- GALLERIA SPARSA ---------------------------------------------------->
-  <section class="sparsa" aria-labelledby="t-sparsa">
-    <div class="sparsa__fissa">
-      <div class="sparsa__titolo">
-        <p class="occhiello" style="justify-content:center">@campingsenarrubia</p>
-        <h2 class="titolo-xl" id="t-sparsa">Giornate <em>all’aria aperta</em></h2>
-        <a class="btn btn--linea" href="https://www.instagram.com/campingsenarrubia/" target="_blank" rel="noopener">Seguici su Instagram</a>
-      </div>
-      <figure class="sparsa__foto" data-x="8"  data-y="10" style="left:4%;top:8%;width:clamp(140px,17vw,260px);aspect-ratio:4/5;margin:0"><img src="../assets/foto/ds-spiaggia-relax.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="30" data-y="4"  style="left:27%;top:3%;width:clamp(110px,12vw,190px);aspect-ratio:1;margin:0"><img src="../assets/foto/ds-cartelli.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="72" data-y="6"  style="right:22%;top:6%;width:clamp(130px,14vw,220px);aspect-ratio:3/4;margin:0"><img src="../assets/foto/ds-cavalli.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="94" data-y="18" style="right:3%;top:14%;width:clamp(150px,18vw,280px);aspect-ratio:4/3;margin:0"><img src="../assets/foto/ds-oasi-birdwatching.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="6"  data-y="88" style="left:6%;bottom:8%;width:clamp(150px,18vw,280px);aspect-ratio:4/3;margin:0"><img src="../assets/foto/ristorante.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="34" data-y="96" style="left:30%;bottom:3%;width:clamp(110px,12vw,190px);aspect-ratio:3/4;margin:0"><img src="../assets/foto/ds-tenda.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="68" data-y="94" style="right:26%;bottom:5%;width:clamp(120px,13vw,210px);aspect-ratio:1;margin:0"><img src="../assets/foto/ds-pineta-cielo.jpg" alt="" loading="lazy"></figure>
-      <figure class="sparsa__foto" data-x="94" data-y="84" style="right:4%;bottom:10%;width:clamp(140px,16vw,250px);aspect-ratio:4/5;margin:0"><img src="../assets/foto/camper.jpg" alt="" loading="lazy"></figure>
     </div>
   </section>
 
@@ -313,6 +296,16 @@
       <span class="se-archi se-archi--ad" aria-hidden="true"></span>
       <span><strong>Quale fa per te?</strong><span class="btn btn--bianco">Usa il filtro <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span></span>
     </a>`;
+
+  // Piazzole S M L: stesse card della pagina piazzole, in versione breve
+  const scalaP = { s: 56, m: 76, l: 100 };
+  document.getElementById('taglie-home').innerHTML = PIAZZOLE.map(p => `
+    <a class="taglia appare" href="piazzole.html">
+      <span class="taglia__sigla" aria-hidden="true">${p.sigla}</span>
+      <div><h3>Piazzola ${p.nome}</h3><p>${p.per}</p></div>
+      <div class="taglia__ingombro" aria-hidden="true"><img src="../assets/icone/${p.id === 's' ? 'tenda' : 'camper-roulotte'}.svg" alt="" style="height:${scalaP[p.id]}%"></div>
+      <span class="link-freccia">Misure e zone <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></span>
+    </a>`).join('');
 </script>
 <script src="js/sito.js"></script>
 </body>
