@@ -13,7 +13,7 @@
   // V2: Piazzole, Mappa e Info utili diventano voci di primo livello (richiesta del cliente).
   const VOCI = [
     ['Sistemazioni', 'sistemazioni.html'], ['Piazzole', 'piazzole.html'], ['Mappa', 'mappa.html'],
-    ['Servizi', '#'], ['Pet', '#'], ['Offerte', 'offerte.html'], ['Info utili', 'info-utili.html'], ['Dove siamo', 'index.html#dove'],
+    ['Servizi', 'servizi.html'], ['Pet', 'servizi.html#pet'], ['Offerte', 'offerte.html'], ['Info utili', 'info-utili.html'], ['Dove siamo', 'index.html#dove'],
   ];
   const qui = location.pathname.split('/').pop() || 'index.html';
   const attiva = h => (qui.startsWith('casa-mobile') && h === 'sistemazioni.html') || h === qui ? ' aria-current="page"' : '';

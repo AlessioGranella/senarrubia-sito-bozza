@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Schede alloggio della bozza V2, generate dallo stesso modello di casa-mobile-mirto.html.
 
-Mirto resta fatta a mano (ha la pianta disegnata). Le altre 6 si rigenerano con:
+Mirto resta fatta a mano. Le altre 6 si rigenerano con:
     python3 genera-schede.py
 Testi presi dalle schede del sito attuale (senarrubia.com/sistemazioni/…, 13/11/2026).
 Foto: la prima è quella ad alta risoluzione in ../assets/foto, le altre sono quelle
 ufficiali del motore MyGuestCare (850 px) in img/alloggi/<id>/: da sostituire con gli originali.
 """
 from pathlib import Path
+
+from piante import PIANTE  # piante ridisegnate dalle planimetrie del cliente (1/12/2026)
 
 QUI = Path(__file__).parent
 IC = '../assets/icone/sistemazione.svg'
@@ -184,8 +186,22 @@ def scheda(a):
             <div><h3 data-n="{n}"><span class="num">{n}</span>{t}</h3>
               <ul>{''.join(pill(i, x) for i, x in voci)}</ul></div>
           </div>'''
-    ev = (f'\n        <div class="pianta__evidenza appare" style="margin:0 0 18px">{ic("separato")}<span>{a["evidenza"]}</span></div>'
+    ev = (f'\n            <div class="pianta__evidenza">{ic("separato")}<span>{a["evidenza"]}</span></div>'
           if a.get('evidenza') else '')
+    lodge = a['tipo'] == 'Tenda lodge'
+    leg = '<span><i style="background:var(--se-bianco)"></i>Ambienti</span>'
+    if a.get('evidenza'):
+        leg += '<span><i style="background:color-mix(in srgb,var(--se-cielo) 18%,var(--se-bianco))"></i>WC indipendente</span>'
+    if lodge:
+        leg += '<span><i style="background:repeating-linear-gradient(45deg,var(--se-sabbia) 0 3px,var(--se-bianco) 3px 6px)"></i>Pedana</span>'
+    leg += '<span>Tocca un ambiente per vedere cosa c’è</span><span>Schema indicativo dalla pianta del produttore</span>'
+    pianta = f'''
+        <figure class="pianta{' pianta--verticale' if lodge else ''} appare" style="margin:0 0 18px" aria-label="Pianta {art} {a['nome']}">
+          {PIANTE[a['id']]()}
+          <figcaption>{ev}
+            <div class="pianta__legenda">{leg}</div>
+          </figcaption>
+        </figure>'''
     d = a['dotazioni']
     dot = ''.join(f'<h3>{t}</h3><ul class="dotazioni-l">{"".join(pill(i, x) for i, x in d[k])}</ul>\n    '
                   for k, t in [('cucina', 'Cucina'), ('dormire', 'Dormire'), ('bagno', 'Bagno'), ('fuori', 'Casa e fuori')])
@@ -233,14 +249,14 @@ def scheda(a):
         <div class="bottoni-i">
           <button type="button" class="chip-i" data-apri="cassetto-condizioni"><span class="chip-i__i" aria-hidden="true">i</span>Condizioni di prenotazione</button>
           <button type="button" class="chip-i" data-apri="cassetto-dotazioni"><span class="chip-i__i" aria-hidden="true">i</span>Tutte le dotazioni</button>
-          <a class="chip-i" href="#t-amb"><span class="chip-i__i" aria-hidden="true" style="font-style:normal">⌂</span>Com’è fatta</a>
+          <a class="chip-i" href="#t-amb"><span class="chip-i__i" aria-hidden="true" style="font-style:normal">⌂</span>Guarda la pianta</a>
         </div>
       </header>
 
       <!-- COM'È FATTA ------------------------------------------------->
       <section class="scheda__blocco" aria-labelledby="t-amb">
         <h2 id="t-amb" data-righe>Com’è fatta</h2>
-        <p class="sotto">Ambiente per ambiente, cosa trovi. <span class="nota-bozza">Pianta da avere dal produttore</span></p>{ev}
+        <p class="sotto">La pianta e, ambiente per ambiente, cosa trovi.</p>{pianta}
         <div class="ambienti">{amb}
         </div>
       </section>
