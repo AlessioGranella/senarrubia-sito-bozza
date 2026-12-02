@@ -495,3 +495,8 @@ a.taglia .link-freccia { justify-self: start; }
 .faq-blocco { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
 .faq-blocco .faq-lista { margin-top: 0; }
 @media (max-width: 900px) { .faq-blocco { grid-template-columns: 1fr; } }
+
+/* Card sistemazioni: dati più leggibili sulla foto (2/12/2026) */
+.card-s::after { background: linear-gradient(180deg, rgba(40, 14, 10, 0) 35%, rgba(40, 14, 10, .55) 65%, rgba(40, 14, 10, .88) 100%); }
+.card-s__dati { gap: 6px; flex-wrap: wrap; }
+.card-s__dati span { padding: 6px 12px 6px 10px; border-radius: var(--se-radius-pill); background: rgba(40, 14, 10, .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(255, 255, 255, .18); text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
