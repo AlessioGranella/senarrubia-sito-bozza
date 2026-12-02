@@ -431,3 +431,6 @@ a.taglia .link-freccia { justify-self: start; }
 @media (max-width: 900px) { .servizi-g--inverso > :first-child { order: 0; } .filiera, .pet-servizi { grid-template-columns: 1fr; } }
 .pianta .veranda--scoperta { fill: var(--se-bianco); }
 .pianta--verticale svg { max-width: 540px; margin-inline: auto; }
+
+/* Cifre del manifesto: il numero con la sua unità resta su una riga (20.000 m²) */
+.manifesto__cifre strong { white-space: nowrap; }
