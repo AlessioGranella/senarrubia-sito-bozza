@@ -485,3 +485,13 @@ a.taglia .link-freccia { justify-self: start; }
 }
 @media (max-width: 560px) { .spazi-cane { grid-template-columns: 1fr; } }
 .serate .bazar h3 { display: block; margin: 0 0 8px; font-size: var(--se-fs-caption); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+
+/* ===================== FAQ (2/12/2026) ===================== */
+.faq-lista { display: grid; gap: 10px; margin-top: 20px; }
+.faq summary { font-size: 1.05rem; line-height: 1.35; }
+.faq summary .ic { flex: none; }
+.faq .esteso__testo p { margin: 0; line-height: 1.6; }
+.faq .esteso__testo a { color: var(--se-cotto); font-weight: 700; }
+.faq-blocco { display: grid; grid-template-columns: 4fr 8fr; gap: clamp(32px, 5vw, 80px); align-items: start; }
+.faq-blocco .faq-lista { margin-top: 0; }
+@media (max-width: 900px) { .faq-blocco { grid-template-columns: 1fr; } }

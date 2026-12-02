@@ -59,4 +59,4 @@ File in `~/Downloads/02.12 - Roberta/`.
   da «sezioni aggiuntive pagina servizi.docx»; il Pet diventa un blocco di rimando («Blocco pagina servizi…docx»).
 - `pet.html` (nuova) da «Pagina PET.docx»; il menu «Pet» punta qui. Foto dei cani: segnaposto.
 - «Nelle vicinanze» (veterinari, toelettatura, dog sitter) tolto: tornerà in primavera.
-- FAQ («in approvazione al cliente»): non ancora nel sito.
+- FAQ: `faq.html` + blocco in fondo a `piazzole.html`, GENERATI da `genera-faq.py` (testi lì; date apertura/chiusura = segnaposto). Testi ancora in approvazione al cliente. Link nel footer.
