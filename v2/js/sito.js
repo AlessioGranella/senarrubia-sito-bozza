@@ -346,3 +346,11 @@
     tl.from('.sparsa__titolo', { scale: .85, opacity: 0, duration: .8 }, .2);
   }
 })();
+
+/* Date: un tocco in qualunque punto del campo apre il calendario (2/12/2026) */
+document.addEventListener('click', e => {
+  const campo = e.target.closest('.box-prenota__date label, .prenota__campo');
+  const input = campo?.querySelector('input[type=date]');
+  if (!input || !input.showPicker) return;
+  try { input.showPicker(); } catch (_) {}
+});

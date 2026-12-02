@@ -500,3 +500,10 @@ a.taglia .link-freccia { justify-self: start; }
 .card-s::after { background: linear-gradient(180deg, rgba(40, 14, 10, 0) 35%, rgba(40, 14, 10, .55) 65%, rgba(40, 14, 10, .88) 100%); }
 .card-s__dati { gap: 6px; flex-wrap: wrap; }
 .card-s__dati span { padding: 6px 12px 6px 10px; border-radius: var(--se-radius-pill); background: rgba(40, 14, 10, .5); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(255, 255, 255, .18); text-shadow: 0 1px 2px rgba(0, 0, 0, .35); }
+
+/* Box prenota nelle schede: le due date stanno nel riquadro, icona del calendario sempre visibile (2/12/2026) */
+.box-prenota__date { grid-template-columns: minmax(0, 1fr); }
+.box-prenota__date label { min-width: 0; padding: 10px 14px; cursor: pointer; }
+.box-prenota__date label + label { border-left: 0; border-top: 1.5px solid var(--se-border-soft); }
+.box-prenota__date input { min-width: 0; font-size: 1rem; cursor: pointer; }
+.box-prenota__date input::-webkit-calendar-picker-indicator { margin-left: 2px; padding: 0; cursor: pointer; }
