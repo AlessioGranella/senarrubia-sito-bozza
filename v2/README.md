@@ -51,3 +51,12 @@ Le coordinate di zone e servizi sulla mappa sono in `js/mappa.js`.
 
 - Testi da «scheda rist bar market», «scheda chiosco bar in piscina», «SERVIZI PET».
 - Da avere: foto di bar, minimarket e bazar; calendario serate 2027; nomi e contatti di veterinari, toelettatura e dog sitter (la struttura chiede prima il permesso).
+
+## Revisione Roberta (2/12/2026)
+File in `~/Downloads/02.12 - Roberta/`.
+- Home: modulo Servizi dai commenti di «Modulo servizi in hompage.pdf»; cifre sotto la hero; pannelli oasi → pineta → mare.
+- `servizi.html`: commenti di «pagina servizi con commenti.pdf» + moduli Piscina, Animazione (fondo rosso, con le serate), Sport
+  da «sezioni aggiuntive pagina servizi.docx»; il Pet diventa un blocco di rimando («Blocco pagina servizi…docx»).
+- `pet.html` (nuova) da «Pagina PET.docx»; il menu «Pet» punta qui. Foto dei cani: segnaposto.
+- «Nelle vicinanze» (veterinari, toelettatura, dog sitter) tolto: tornerà in primavera.
+- FAQ («in approvazione al cliente»): non ancora nel sito.

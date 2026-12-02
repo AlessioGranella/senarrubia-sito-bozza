@@ -434,3 +434,54 @@ a.taglia .link-freccia { justify-self: start; }
 
 /* Cifre del manifesto: il numero con la sua unità resta su una riga (20.000 m²) */
 .manifesto__cifre strong { white-space: nowrap; }
+
+/* ===================== SERVIZI · revisione 2/12/2026 (Roberta) ===================== */
+/* Il bottone Pet porta a una pagina a parte: colore diverso e freccia */
+.salta a.salta__pet { background: var(--se-cotto); border-color: var(--se-cotto); color: var(--se-on-brand); }
+.salta a.salta__pet:hover { background: var(--se-fg-title); }
+.salta a.salta__pet img { background: var(--se-bianco); border-radius: 50%; padding: 3px; }
+.salta a.salta__pet .ic { width: 16px; height: 16px; }
+/* Box «Buono a sapersi» = stesso stile dell'angolo bazar, anche con un testo */
+.bazar p { margin: 0; font-weight: 600; font-size: var(--se-fs-small); line-height: 1.5; color: var(--se-fg); }
+.servizio .bazar { margin-top: 0; }
+.sezione--cotto .bazar h3 { color: var(--se-cotto); }
+.sezione--cotto .bazar p { color: var(--se-fg); }
+.serate .bazar { margin-top: clamp(24px, 3vw, 36px); max-width: 640px; }
+/* Gruppi di chip (Sport) */
+.gruppo-chip { margin: 0 0 18px; }
+.gruppo-chip h3 { margin: 0 0 10px; font-size: var(--se-fs-caption); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--se-cotto); }
+.gruppo-chip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.gruppo-chip li { padding: 6px 14px; border-radius: var(--se-radius-pill); border: 1.5px solid var(--se-border-soft); font-weight: 700; font-size: var(--se-fs-small); color: var(--se-fg-title); }
+/* Colonne numerate sul fondo rosso (Animazione) */
+.sezione--cotto .filiera__voce { border-top-color: color-mix(in srgb, var(--se-bianco) 45%, transparent); }
+.sezione--cotto .filiera__n { color: var(--se-sabbia); }
+.sezione--cotto .filiera__voce strong { color: var(--se-on-brand); }
+.sezione--cotto .filiera__voce span:last-child { color: color-mix(in srgb, var(--se-bianco) 80%, transparent); }
+.sezione--cotto .servizi-g__foto--vuota { background: color-mix(in srgb, var(--se-bianco) 10%, transparent); outline-color: color-mix(in srgb, var(--se-bianco) 50%, transparent); }
+/* Blocco Pet su sabbia: card bianche, solo icona e nome */
+.sezione--sabbia .pet-servizi .pet__voce { background: var(--se-bianco); }
+#pet .pet__voce { grid-template-columns: 56px 1fr; align-items: center; padding: 18px 22px; }
+#pet .pet__voce img { width: 56px; height: 56px; }
+
+/* ===================== PAGINA PET (2/12/2026) ===================== */
+.spazi-cane { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--se-space-4); }
+.spazio-cane { background: var(--se-bianco); border-radius: var(--se-radius-lg); overflow: hidden; padding-bottom: 22px; }
+.spazio-cane__foto { aspect-ratio: 4 / 3; display: grid; place-items: center; align-content: center; gap: 12px; border-radius: var(--se-radius-lg) var(--se-radius-lg) 0 0; }
+.spazio-cane__foto img { width: 64px; height: 64px; }
+.spazio-cane h3 { margin: 18px 22px 6px; font-size: 1.15rem; font-weight: 900; color: var(--se-fg-title); }
+.spazio-cane p { margin: 0 22px; font-size: var(--se-fs-small); color: var(--se-fg-muted); line-height: 1.5; }
+.dove-cane { display: grid; grid-template-columns: 5fr 7fr; gap: var(--se-space-4); align-items: stretch; }
+.dove-cane__foto { border-radius: var(--se-radius-lg); min-height: 320px; }
+.dove-cane .in-breve-l { grid-template-columns: 1fr 1fr; margin: 0; align-content: start; }
+.galleria-cani { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.galleria-cani__foto { aspect-ratio: 1; border-radius: var(--se-radius-lg); }
+.galleria-cani__nota { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.chiusura-cane { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: clamp(28px, 4vw, 48px); }
+.chiusura-cane .lead { margin: 0; }
+@media (max-width: 900px) {
+  .spazi-cane { grid-template-columns: 1fr 1fr; }
+  .dove-cane, .dove-cane .in-breve-l { grid-template-columns: 1fr; }
+  .galleria-cani { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) { .spazi-cane { grid-template-columns: 1fr; } }
+.serate .bazar h3 { display: block; margin: 0 0 8px; font-size: var(--se-fs-caption); font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }

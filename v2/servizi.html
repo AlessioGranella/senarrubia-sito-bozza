@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Servizi · S'Ena Arrubia Camping Village</title>
-<meta name="description" content="Ristorante e pizzeria con i prodotti di Arborea, bar, minimarket e bazar, chiosco bar in piscina con le serate, e i servizi per chi viaggia con il cane.">
+<meta name="description" content="Ristorante e pizzeria con i prodotti di Arborea, bar, minimarket e bazar, chiosco bar in piscina, piscina, animazione, sport e la vacanza con il cane.">
 <meta name="robots" content="noindex">
 <!-- BOZZA V2 · testi dalle schede del cliente (Sito/00. MATERIALE DA CLIENTE, 1/12/2026):
-     «scheda rist bar market», «scheda chiosco bar in piscina», «SERVIZI PET». -->
+     «scheda rist bar market», «scheda chiosco bar in piscina», «SERVIZI PET».
+     Revisione Roberta 2/12/2026 (Downloads/02.12 - Roberta): commenti al PDF della pagina,
+     «sezioni aggiuntive pagina servizi» (Piscina, Animazione, Sport), «Blocco pagina servizi» (Pet → pet.html). -->
 <link rel="icon" href="../assets/brand/pittogramma-ufficiale.svg">
 <link rel="stylesheet" href="../assets/css/tokens.css">
 <link rel="stylesheet" href="../assets/css/sito.css">
@@ -22,13 +24,16 @@
     <nav class="briciole" aria-label="Sei qui" style="color:var(--se-fg-muted)"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Servizi</span></nav>
     <p class="occhiello">Servizi</p>
     <h1 class="titolo-xl" data-righe style="margin-bottom:12px">Mangiare, fare la spesa, <em>stare insieme</em></h1>
-    <p class="sotto-titolo">Ristorante e pizzeria, bar, minimarket, il chiosco in piscina con le serate e tutto quello che serve a chi viaggia con il cane. Senza uscire dal campeggio.</p>
+    <p class="sotto-titolo">Ristorante e pizzeria, bar, minimarket, la piscina con il suo chiosco, l’animazione, lo sport e tutto quello che serve a chi viaggia con il cane. Senza uscire dal campeggio.</p>
     <nav class="salta" aria-label="Servizi in questa pagina">
       <a href="#ristorante"><img src="../assets/icone/ristorante.svg" alt="">Ristorante e pizzeria</a>
       <a href="#bar"><img src="../assets/icone/bar.svg" alt="">Bar</a>
       <a href="#minimarket"><img src="../assets/icone/corner-shop.svg" alt="">Minimarket e bazar</a>
-      <a href="#chiosco"><img src="../assets/icone/piscina.svg" alt="">Chiosco in piscina</a>
-      <a href="#pet"><img src="../assets/icone/area-cani.svg" alt="">Pet</a>
+      <a href="#chiosco"><img src="../assets/icone/cocktail.svg" alt="">Chiosco bar in piscina</a>
+      <a href="#piscina"><img src="../assets/icone/piscina.svg" alt="">Piscina</a>
+      <a href="#animazione"><img src="../assets/icone/area-spettacoli.svg" alt="">Animazione</a>
+      <a href="#sport"><img src="../assets/icone/campo-calcio.svg" alt="">Sport</a>
+      <a class="salta__pet" href="pet.html"><img src="../assets/icone/area-cani.svg" alt="">Vacanza con il cane<svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
     </nav>
   </section>
 
@@ -47,7 +52,8 @@
           <li class="appare"><img src="../assets/icone/piatti-terra-mare.svg" alt=""><span>Piatti di terra e di mare</span></li>
           <li class="appare"><img src="../assets/icone/pizza.svg" alt=""><span>Pizzeria<small>Pizze di terra e di mare</small></span></li>
           <li class="appare"><img src="../assets/icone/vegetariano.svg" alt=""><span>Vegetariano e vegano<small>Ci sono sempre opzioni</small></span></li>
-          <li class="appare"><span class="servizi-l__ic"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#clima"/></svg></span><span>Sala climatizzata<small>E un’ampia veranda con ventilatori</small></span></li>
+          <li class="appare"><span class="servizi-l__ic"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#clima"/></svg></span><span>Sala climatizzata</span></li>
+          <li class="appare"><span class="servizi-l__ic"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#veranda"/></svg></span><span>Ampia veranda esterna<small>Con ventilatori a soffitto</small></span></li>
         </ul>
         <a class="btn btn--scuro appare" href="tel:+393409728571"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#telefono"/></svg>Prenota un tavolo · 340 972 8571</a>
       </div>
@@ -106,8 +112,7 @@
   </section>
 
   <!-- CHIOSCO IN PISCINA --------------------------------------------------->
-  <section class="sezione sezione--cotto servizio" id="chiosco" aria-labelledby="t-chio">
-    <span class="se-archi se-archi--bs" style="--se-archi-d:560px;opacity:.1" aria-hidden="true"></span>
+  <section class="sezione sezione--sabbia servizio" id="chiosco" aria-labelledby="t-chio">
     <div class="contenitore servizi-g servizi-g--inverso">
       <div style="position:relative">
         <div class="servizi-g__foto tenda-img" data-parallasse><img src="../assets/foto/ds-piscina.jpg" alt="Una ragazza al sole sul lettino a bordo piscina" loading="lazy"></div>
@@ -116,8 +121,8 @@
       <div>
         <p class="occhiello">Chiosco bar in piscina</p>
         <h2 class="titolo-l" id="t-chio" data-righe>Di fronte alla piscina, <em>verso il tramonto</em></h2>
-        <p class="lead appare">Il chiosco è davanti alla piscina e alla zona spettacoli dove la sera c’è l’animazione. La veranda è nella parte del campeggio più vicina al mare: da qui si guardano i tramonti.</p>
-        <ul class="servizi-l servizi-l--scuro">
+        <p class="lead appare">Si trova proprio davanti alla piscina, a pochi passi dalla zona dove la sera si fa animazione. La veranda guarda verso il mare, nella parte del campeggio più vicina alla spiaggia: è il posto giusto per goderti il tramonto a fine giornata. Uno spazio accogliente, pensato per rilassarti.</p>
+        <ul class="servizi-l">
           <li class="appare"><img src="../assets/icone/gelato.svg" alt=""><span>Caffè, bibite e gelati<small>E gli altri prodotti da bar</small></span></li>
           <li class="appare"><img src="../assets/icone/pizzetta.svg" alt=""><span>Panini e pizzette</span></li>
           <li class="appare"><img src="../assets/icone/cocktail.svg" alt=""><span>Cocktail<small>Di ogni tipo</small></span></li>
@@ -125,55 +130,112 @@
         </ul>
       </div>
     </div>
+  </section>
+
+  <!-- PISCINA (sezioni aggiuntive, 2/12) ----------------------------------->
+  <section class="sezione servizio" id="piscina" aria-labelledby="t-pisc">
+    <div class="contenitore servizi-g">
+      <div style="position:relative">
+        <div class="servizi-g__foto tenda-img" data-parallasse><img src="../assets/foto/ds-piscina-drone.jpg" alt="La piscina vista dall’alto, con il solarium intorno" loading="lazy"></div>
+        <div class="servizi-g__foto-2 appare"><img src="../assets/foto/ds-piscina-famiglia.jpg" alt="Un papà e la figlia in piscina" loading="lazy"></div>
+      </div>
+      <div>
+        <p class="occhiello">Piscina</p>
+        <h2 class="titolo-l" id="t-pisc" data-righe>La calma dell’acqua, <em>il calore del sole</em></h2>
+        <p class="lead appare">Una piscina all’aperto in mezzo al campeggio, con una vasca adatta ai più piccoli e il solarium tutto intorno. Perfetta per le giornate di vento o quando hai voglia di cambiare dal mare.</p>
+        <ul class="servizi-l">
+          <li class="appare"><span class="servizi-l__ic"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#ombrellone"/></svg></span><span>Solarium<small>Lettini e ombrelloni</small></span></li>
+          <li class="appare"><img src="../assets/icone/bar.svg" alt=""><span>Chiosco bar<small>Bibite, gelati, panini</small></span></li>
+          <li class="appare"><img src="../assets/icone/piscina.svg" alt=""><span>Attività in acqua<small>Acquagym e giochi</small></span></li>
+        </ul>
+        <p class="servizio__nota appare"><svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#orologio"/></svg>Dalle 10 alle 13 e dalle 15 alle 19.30.</p>
+        <div class="bazar appare">
+          <h3>Buono a sapersi</h3>
+          <ul><li>Cuffia obbligatoria</li><li>Bambini sempre con un adulto</li><li>Cani non ammessi nell’area piscina</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANIMAZIONE (sfondo rosso per dargli risalto) ---------------------------->
+  <section class="sezione sezione--cotto servizio" id="animazione" aria-labelledby="t-anim">
+    <span class="se-archi se-archi--bs" style="--se-archi-d:560px;opacity:.1" aria-hidden="true"></span>
+    <div class="contenitore servizi-g servizi-g--inverso">
+      <div style="position:relative">
+        <div class="servizi-g__foto servizi-g__foto--vuota"><span class="nota-bozza">Foto dell’animazione da avere</span></div>
+      </div>
+      <div>
+        <p class="occhiello">Animazione</p>
+        <h2 class="titolo-l" id="t-anim" data-righe>Giornate piene, <em>serate in compagnia</em></h2>
+        <p class="lead appare">Di giorno i bambini giocano con lo staff, fanno amicizia e non si annoiano mai. I grandi possono unirsi o godersi un po’ di calma. La sera ci si ritrova tutti davanti alla piscina, nella zona spettacoli.</p>
+      </div>
+    </div>
+    <div class="contenitore filiera">
+      <div class="filiera__voce appare"><span class="filiera__n">01</span><strong>Mini club</strong><span>Giochi, laboratori e baby dance per i più piccoli.</span></div>
+      <div class="filiera__voce appare"><span class="filiera__n">02</span><strong>Per i grandi</strong><span>Risveglio muscolare, tornei e balli di gruppo.</span></div>
+      <div class="filiera__voce appare"><span class="filiera__n">03</span><strong>La sera</strong><span>Spettacoli, musica e serate a tema.</span></div>
+    </div>
     <div class="contenitore serate">
       <h3 class="appare"><img src="../assets/icone/area-spettacoli.svg" alt="">Le serate</h3>
       <ul>
         <li class="appare">Animazione serale</li><li class="appare">DJ set</li><li class="appare">Balli folk sardi</li>
         <li class="appare">Serate a tema</li><li class="appare">Arrostite</li><li class="appare">Serate pizza</li>
       </ul>
-      <p class="appare"><span class="nota-bozza">Calendario delle serate 2027 da avere</span></p>
+      <div class="bazar appare">
+        <h3>Buono a sapersi</h3>
+        <p>L’animazione è attiva dal 26 giugno al 4 settembre. Programma completo in alta stagione.</p>
+      </div>
     </div>
   </section>
 
-  <!-- PET ------------------------------------------------------------------>
-  <section class="sezione servizio" id="pet" aria-labelledby="t-pet">
+  <!-- SPORT -------------------------------------------------------------------->
+  <section class="sezione servizio" id="sport" aria-labelledby="t-sport">
+    <div class="contenitore servizi-g">
+      <div style="position:relative">
+        <div class="servizi-g__foto tenda-img" data-parallasse><img src="../assets/foto/piscina-drone.jpg" alt="Il campo da calcetto e quello da beach volley visti dall’alto" loading="lazy"></div>
+        <div class="servizi-g__foto-2 appare"><img src="../assets/foto/ds-spiaggia-drone.jpg" alt="Il mare davanti al campeggio visto dall’alto" loading="lazy"></div>
+      </div>
+      <div>
+        <p class="occhiello">Sport</p>
+        <h2 class="titolo-l" id="t-sport" data-righe>Per chi in vacanza <em>non sta mai fermo</em></h2>
+        <p class="lead appare">Una partita la mattina presto, un torneo con gli amici conosciuti in campeggio, o il vento giusto per uscire in mare. Qui puoi scegliere il ritmo della tua giornata.</p>
+        <div class="gruppo-chip appare">
+          <h3>In campeggio</h3>
+          <ul><li>Parco giochi</li><li>Tennis</li><li>Calcetto</li><li>Beach volley</li><li>Ping pong</li><li>Bocce</li></ul>
+        </div>
+        <div class="gruppo-chip appare">
+          <h3>Al mare e nei dintorni</h3>
+          <ul><li>Kite</li><li>Wingfoil</li><li>SUP</li><li>Percorsi in bici</li><li>Escursioni a cavallo</li></ul>
+        </div>
+        <div class="bazar appare">
+          <h3>Buono a sapersi</h3>
+          <p>In alta stagione l’animazione organizza tornei e acquagym.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PET: blocco di rimando alla pagina dedicata -------------------------------->
+  <section class="sezione sezione--sabbia servizio" id="pet" aria-labelledby="t-pet">
     <div class="contenitore">
       <div class="intesta">
         <div>
-          <p class="occhiello">Pet friendly</p>
-          <h2 class="titolo-l" id="t-pet" data-righe>Il tuo cane è <em>il benvenuto</em></h2>
-          <p class="lead appare">Siamo felici di accogliere i vostri amici a quattro zampe: dove possono stare, dove no, e gli spazi fatti apposta per loro.</p>
+          <p class="occhiello">In vacanza con loro</p>
+          <h2 class="titolo-l" id="t-pet" data-righe>Il tuo cane è <em>di casa</em></h2>
+          <p class="lead appare">Dog beach, dog area all’ombra dei pini, docce dedicate e verande con cancelletto: tutto quello che serve per partire insieme.</p>
         </div>
-        <a class="link-freccia" href="info-utili.html#animali">Il regolamento per gli animali <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
+        <a class="link-freccia" href="pet.html">Scopri la vacanza con il tuo amico a 4 zampe <svg class="ic"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
       </div>
-
       <div class="pet-servizi">
-        <div class="pet__voce appare"><img src="../assets/icone/area-cani.svg" alt=""><strong>Dog area</strong><span>Recintata, con il fondo in erba, all’ombra dei pini.</span></div>
-        <div class="pet__voce appare"><img src="../assets/icone/spiaggia-cani.svg" alt=""><strong>Dog Beach</strong><span>Un tratto di spiaggia dedicato ai cani.</span></div>
-        <div class="pet__voce appare"><img src="../assets/icone/doccia-cani.svg" alt=""><strong>Due docce per cani</strong><span>Una all’uscita della spiaggia, una dentro il campeggio.</span></div>
-      </div>
-
-      <ul class="in-breve-l" style="margin-top:clamp(28px,3vw,40px)">
-        <li><span class="segno"><svg class="ic"><use href="../assets/icone/sistemazione.svg#spunta"/></svg></span><span><b>Negli alloggi</b>Tutte le verande hanno il cancelletto di sicurezza.</span></li>
-        <li><span class="segno"><svg class="ic"><use href="../assets/icone/sistemazione.svg#spunta"/></svg></span><span><b>In piazzola</b>Con te, per tutto il soggiorno.</span></li>
-        <li class="is-no"><span class="segno"><svg class="ic"><use href="../assets/icone/sistemazione.svg#no"/></svg></span><span><b>Non nei servizi igienici</b>I servizi comuni sono vietati agli animali.</span></li>
-        <li class="is-no"><span class="segno"><svg class="ic"><use href="../assets/icone/sistemazione.svg#no"/></svg></span><span><b>Non in piscina</b>Né nell’area piscina né al solarium.</span></li>
-      </ul>
-
-      <div class="pet-vicino appare">
-        <h3>Nelle vicinanze</h3>
-        <ul>
-          <li><span class="vuoto-dato">Ambulatori e cliniche veterinarie</span></li>
-          <li><span class="vuoto-dato">Centri di toelettatura</span></li>
-          <li><span class="vuoto-dato">Dog sitter</span></li>
-        </ul>
-        <p><span class="nota-bozza">Nomi e contatti in arrivo: la struttura chiede prima il permesso di pubblicarli</span></p>
+        <div class="pet__voce appare"><img src="../assets/icone/spiaggia-cani.svg" alt=""><strong>Dog beach</strong></div>
+        <div class="pet__voce appare"><img src="../assets/icone/area-cani.svg" alt=""><strong>Dog area</strong></div>
+        <div class="pet__voce appare"><img src="../assets/icone/doccia-cani.svg" alt=""><strong>Docce</strong></div>
       </div>
     </div>
   </section>
 
   <!-- MAPPA ---------------------------------------------------------------->
-  <section class="sezione sezione--sabbia" aria-labelledby="t-dove" style="padding-block:clamp(56px,7vw,96px)">
+  <section class="sezione sezione--acqua" aria-labelledby="t-dove" style="padding-block:clamp(56px,7vw,96px)">
     <div class="contenitore intesta" style="margin-bottom:0">
       <div><p class="occhiello">Dove sono</p><h2 class="titolo-l" id="t-dove" data-righe style="margin-bottom:8px">Trova ogni servizio <em>sulla mappa</em></h2><p class="sotto-titolo">Ristorante, bar, minimarket, piscina, dog area: tocca un servizio e lo vedi nel campeggio.</p></div>
       <a class="btn btn--scuro" href="mappa.html">Apri la mappa <svg class="ic" aria-hidden="true"><use href="../assets/icone/sistemazione.svg#freccia"/></svg></a>
