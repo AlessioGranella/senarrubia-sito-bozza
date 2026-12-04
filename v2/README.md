@@ -34,7 +34,7 @@ Le coordinate di zone e servizi sulla mappa sono in `js/mappa.js`.
 ## Schede alloggio (13/11/2026)
 
 - `casa-mobile-mirto.html` è fatta a mano (ha la pianta disegnata).
-- Le altre 6 schede (Sunset Comfort, Sunset Comfort Plus, Fenicottero, Fenicottero Plus, Tenda Lodge Safari, Tenda Lodge Oasi) si generano con `python3 genera-schede.py`: testi e foto stanno lì dentro, il comportamento in `js/scheda.js`. Non modificare a mano gli HTML generati.
+- Le altre 7 schede (Giglio, Sunset Comfort, Sunset Comfort Plus, Fenicottero, Fenicottero Plus, Tenda Lodge Safari, Tenda Lodge Oasi) si generano con `python3 genera-schede.py`: testi e foto stanno lì dentro, il comportamento in `js/scheda.js`. Non modificare a mano gli HTML generati.
 - Il modulo «Verifica disponibilità» di ogni scheda apre il motore con l'alloggio in cima (`data-prenota="<id>"` → `productsel`, ID in `motore` di `js/dati.js`).
 - Foto: la prima è quella ad alta risoluzione di `../assets/foto`, le altre sono quelle ufficiali del motore (850 px) in `img/alloggi/<id>/`. Da sostituire con gli originali.
 - Da avere dalla struttura: piante delle 6 sistemazioni, zona e distanze, foto della cameretta di Sunset Comfort, del soggiorno di Sunset Comfort Plus e del bagno della Tenda Safari.
@@ -45,7 +45,17 @@ Le coordinate di zone e servizi sulla mappa sono in `js/mappa.js`.
 - Planimetrie del cliente in `../../00. MATERIALE DA CLIENTE/1. Planimetrie/`. Ridisegnate nello stile della bozza in `piante.py` (coordinate ricalcate sulle immagini, numeri = ambienti della lista «Com'è fatta»).
 - `genera-schede.py` le inserisce nelle 6 schede generate; la Mirto (fatta a mano) ha ricevuto la sua una volta sola da `piante.mirto()`.
 - Comportamento (tocca un ambiente ⇄ scheda) in `js/scheda.js` per le schede generate, inline nella Mirto.
-- `Giglio.jpeg` non corrisponde a nessun alloggio in vendita: non usata.
+- `Giglio.jpeg` = pianta della Casa mobile Giglio (vedi sotto).
+
+## Casa mobile Giglio (4/12/2026)
+
+- Testo del cliente: 4 posti letto, soggiorno con angolo cottura e frigorifero grande, matrimoniale, cameretta con 2 singoli,
+  bagno con WC/doccia/lavabo, aria condizionata, veranda semicoperta, servizi inclusi come le altre case.
+- Sono due case NON identiche vendute come una sola tipologia (solo 2 unità): le foto in `img/alloggi/giglio/` e `../assets/foto/giglio*.jpg`
+  vengono da `00. MATERIALE DA CLIENTE/CASA GIGLIO/` e mostrano tutte e due.
+- m² = 26, ricavati dalla pianta (8,60 × 3,00 m, misure approssimate): da confermare.
+- Da avere: ID sul motore MyGuestCare (oggi non c'è: `motore: null`, il box apre il motore senza mettere la Giglio in cima),
+  zona («zona 300», la indicano loro sulla mappa), foto di camera, cameretta e bagno, significato di «altezza 240 cm» del frigorifero.
 
 ## Servizi (1/12/2026)
 

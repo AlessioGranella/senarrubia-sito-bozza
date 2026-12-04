@@ -276,7 +276,39 @@ def tenda_oasi():
     return _lodge('Oasi', 'curva')
 
 
+# ------------------------------------------------------------------ GIGLIO (Giglio.jpeg)
+def giglio():
+    # casa 8,60 × 3,00 m come la Mirto: 20–840 × 30–316; veranda 316–412 (coperta a sinistra)
+    # Le Giglio sono due case non identiche vendute come una tipologia: pianta indicativa dal disegno del cliente.
+    p = Pianta(860, 470, 'Pianta della casa mobile Giglio: camera matrimoniale, soggiorno con angolo cottura, bagno, cameretta con due letti singoli, veranda in parte coperta')
+    p.veranda(5, 'M20 316 H293 V412 H20 Z')
+    p.veranda(5, 'M293 316 H840 V412 H293 Z', coperta=False)
+    p.vano(2, 20, 30, 279, 286)
+    p.vano_d(1, 'M299 30 H630 V135 H668 V316 H299 Z')
+    p.vano(4, 630, 30, 114, 105)
+    p.vano_d(3, 'M744 30 H840 V316 H668 V135 H744 Z')
+    p.porta(299, 185, 299, 251)          # matrimoniale → soggiorno
+    p.porta(632, 135, 688, 135)          # bagno
+    p.porta(668, 140, 668, 200)          # cameretta
+    p.porta(296, 316, 362, 316)          # ingresso
+    p.letto(96, 41, 152, 181, 'su', 2); p.r(26, 273, 163, 40)
+    p.r(302, 35, 222, 49, 6); p.r(302, 84, 60, 90, 6); p.r(524, 35, 43, 67)
+    p.r(580, 35, 47, 46); p.r(400, 108, 92, 56, 6)
+    p.r(586, 203, 79, 54); p.piano_cottura(605, 218)
+    p.r(456, 257, 209, 56); p.r(490, 278, 47, 24, 3)
+    p.r(636, 36, 44, 44); p.wc(718, 62, giu=False)
+    p.letto(758, 41, 75, 186, 'su'); p.letto(674, 241, 159, 72, 'sx')
+    p.voce(1, 330, 232, 'Soggiorno e cucina')
+    p.voce(2, 42, 250, 'Matrimoniale')
+    p.num(3, 700, 172, 13); p.et('Cameretta', 680, 222, True)
+    p.num(4, 652, 108, 13); p.et('Bagno', 670, 113, True)
+    p.voce(5, 42, 366, 'Veranda'); p.et('coperta', 64, 392, True); p.et('scoperta', 600, 372, True)
+    p.misura(20, 840, 440, '8,60 × 3,00 M')
+    return p.svg()
+
+
 PIANTE = {
+    'giglio': giglio,
     'sunset-comfort': sunset_comfort, 'sunset-comfort-plus': sunset_comfort_plus,
     'fenicottero': fenicottero, 'fenicottero-plus': fenicottero_plus,
     'tenda-safari': tenda_safari, 'tenda-oasi': tenda_oasi,

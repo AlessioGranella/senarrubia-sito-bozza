@@ -26,6 +26,30 @@ def pill(n, t):
 # foto: (file, didascalia). 'h' = foto alta risoluzione in ../assets/foto, numero = img/alloggi/<id>/<n>.jpg
 # ambienti: (titolo, indice foto o None, [(icona, testo)])
 ALLOGGI = [
+    # Giglio (4/12/2026): testo del cliente, foto e pianta in «00. MATERIALE DA CLIENTE». Sono due case non
+    # identiche vendute come una sola tipologia: foto di entrambe. Ancora senza ID sul motore.
+    dict(
+        id='giglio', file='casa-mobile-giglio.html', tipo='Casa mobile', nome='Giglio',
+        persone=4, mq='26 m²', camere=2, camere_sotto='camere',
+        quarto=('clima', 'Sì', 'aria condizionata'),
+        lead='Soggiorno con angolo cottura attrezzato, una camera matrimoniale e una cameretta con due letti singoli. Fuori, una veranda in parte coperta.',
+        desc='Casa mobile Giglio: 4 persone, due camere, aria condizionata e veranda semicoperta nella pineta di Arborea.',
+        hero='giglio', hero_dida='La casa mobile Giglio nella pineta',
+        foto=[(1, 'Soggiorno e angolo cottura'), (2, 'Il soggiorno, con la porta della camera'), (0, 'La veranda')],
+        ambienti=[
+            ('Soggiorno e cucina', 1, [('cucina', 'Angolo cottura attrezzato'), ('frigorifero', 'Frigorifero grande'), ('clima', 'Aria condizionata')]),
+            ('Camera matrimoniale', None, [('matrimoniale', 'Letto matrimoniale')]),
+            ('Cameretta', None, [('singolo', '2 letti singoli')]),
+            ('Bagno', None, [('doccia', 'Doccia e lavabo'), ('wc', 'WC')]),
+            ('Veranda', 'h', [('veranda', 'Semicoperta'), ('tavolo', 'Tavolo e sedie')]),
+        ],
+        dotazioni=dict(
+            cucina=[('cucina', 'Angolo cottura attrezzato'), ('frigorifero', 'Frigorifero grande'), ('stoviglie', 'Stoviglie per 4 persone')],
+            dormire=[('matrimoniale', 'Letto matrimoniale'), ('singolo', '2 letti singoli'), ('coperta', 'Cuscini e coperte')],
+            bagno=[('doccia', 'Doccia e lavabo'), ('wc', 'WC')],
+            fuori=[('clima', 'Aria condizionata'), ('veranda', 'Veranda semicoperta'), ('tavolo', 'Tavolo e sedie'), ('scopa', 'Kit pulizie')],
+        ),
+    ),
     dict(
         id='sunset-comfort', file='casa-mobile-sunset-comfort.html', tipo='Casa mobile', nome='Sunset Comfort',
         persone=5, mq='24 m²', camere=2, camere_sotto='camere, più letto a soppalco',
